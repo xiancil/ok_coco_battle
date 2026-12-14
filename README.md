@@ -12,7 +12,7 @@
 |---|---|
 | `ok_coco_battle_1.1.0.zip` | 插件本体，解压后放进 `working\ok_import\` |
 | `coco_data_1.0.0.zip` | 队伍数据与角色头像，解压后放进 `working\` |
-| `数据包说明.txt` | 安装步骤 |
+| `coco_data_README.txt` | 安装步骤（原「数据包说明.txt」） |
 
 本仓库主分支放的是插件**源码**：`ok_coco_battle_1.1.0_source.zip`。
 
@@ -45,3 +45,21 @@ ok_coco_battle/
 ## 队伍数据
 
 队伍代码与角色头像属于数据（非代码），安装时放入 `working\configs\custom_teams*` 与 `working\assets\char_heads\`（用户数据区，软件内更新不会删除）。
+
+## 许可证
+
+本项目按 **AGPL-3.0**（GNU Affero General Public License v3.0）发布，许可证全文见 [LICENSE](LICENSE)。
+
+它是 [coco-ww](https://github.com/wk321425/coco-ww) 的插件化封装，coco-ww 派生自 [ok-oldking/ok-wuthering-waves](https://github.com/ok-oldking/ok-wuthering-waves)，两者均为 AGPL-3.0。按 AGPL-3.0 要求，本项目完整源码随主分支与 [Releases](https://github.com/xiancil/ok_coco_battle/releases) 一并提供。
+
+## 致谢
+
+- [wk321425/coco-ww](https://github.com/wk321425/coco-ww)——战斗引擎、深塔 / 矩阵 / 海墟打本逻辑与队伍数据均来自该项目，本仓库负责把它以插件形式接入 OKWW-GB。
+- [ok-oldking/ok-wuthering-waves](https://github.com/ok-oldking/ok-wuthering-waves)——宿主程序，以及插件挂载与任务注册机制的基础。
+- [ok-script](https://github.com/ok-oldking/ok-script)（[ok-script.com](https://ok-script.com/)）——底层框架，遵循 Apache-2.0 + Commons Clause 及附加条款。
+- [wk321425/coco-ww-char-code](https://github.com/wk321425/coco-ww-char-code)——队伍代码工坊。
+- [wk321425/okww-axis](https://github.com/wk321425/okww-axis)——做轴手册。
+- 经上游一并致谢：[lazydog28/mc_auto_boss](https://github.com/lazydog28/mc_auto_boss)、[ok-oldking/OnnxOCR](https://github.com/ok-oldking/OnnxOCR)、[zhiyiYo/PyQt-Fluent-Widgets](https://github.com/zhiyiYo/PyQt-Fluent-Widgets)、[Toufool/AutoSplit](https://github.com/Toufool/AutoSplit)。
+- 角色头像、识图模板等游戏素材版权归库洛游戏所有；队伍代码署名见各队伍目录下的 `team.json`。
+
+> 本插件不修改游戏文件，仅模拟键鼠操作，仅供个人学习与交流使用。
