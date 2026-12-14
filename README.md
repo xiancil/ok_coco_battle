@@ -14,10 +14,7 @@
 | `coco_data_1.0.0.zip` | 队伍数据与角色头像，解压后放进 `working\` |
 | `coco_data_README.txt` | 安装步骤（原「数据包说明.txt」） |
 
-本仓库主分支放的是插件**源码**，两种形态内容一致：
-
-- [`ok_coco_battle/`](ok_coco_battle) —— 可直接在线浏览的源码目录（117 个文件）；
-- `ok_coco_battle_1.1.0_source.zip` —— 同一份源码的打包件，方便一次下载。
+本仓库主分支放的是插件**源码**，按目录形式展开，可直接在线浏览：[`ok_coco_battle/`](ok_coco_battle)（117 个文件）。安装用的打包件在 Release 的 `ok_coco_battle_1.1.0.zip`，内容与这里一致。
 
 ## 结构
 
