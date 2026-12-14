@@ -14,15 +14,20 @@
 | `coco_data_1.0.0.zip` | 队伍数据与角色头像，解压后放进 `working\` |
 | `coco_data_README.txt` | 安装步骤（原「数据包说明.txt」） |
 
-本仓库主分支放的是插件**源码**：`ok_coco_battle_1.1.0_source.zip`。
+本仓库主分支放的是插件**源码**，两种形态内容一致：
+
+- [`ok_coco_battle/`](ok_coco_battle) —— 可直接在线浏览的源码目录（117 个文件）；
+- `ok_coco_battle_1.1.0_source.zip` —— 同一份源码的打包件，方便一次下载。
 
 ## 结构
+
+仓库根目录的 [`ok_coco_battle/`](ok_coco_battle) 就是插件目录，安装时整个文件夹放进 `working\ok_import\`：
 
 ```
 ok_coco_battle/
 ├── manifest.json          # 插件清单（3 个打本任务 + 4 个页签）
 ├── coco_finder.py         # 运行时开关（MetaPathFinder 命名空间隔离）
-├── settings.json          # 开关状态（coco_enabled，默认 false）
+├── settings.json          # 开关状态（coco_enabled，首次运行生成，默认 false）
 ├── src_mirror/src/        # coco 战斗引擎镜像（106 文件）
 ├── HomeTab.py             # 首页
 ├── DashboardTab.py        # 详细面板
